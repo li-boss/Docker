@@ -2,7 +2,7 @@ TARGET := riscv64gc-unknown-none-elf
 KERNEL_ELF := target/$(TARGET)/release/os
 KERNEL_BIN := $(KERNEL_ELF).bin
 OBJCOPY := rust-objcopy --binary-architecture=riscv64
-BOOTLOADER := ../bootloader/opensbi.bin
+BOOTLOADER := ../bootloader/rustsbi.bin
 
 .PHONY: build kernel run clean
 build: kernel
